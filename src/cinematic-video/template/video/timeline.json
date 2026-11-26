@@ -1,0 +1,22 @@
+{
+  "fps": 30,
+  "duration": 28,
+  "seed": 1,
+  "beats": [
+    { "at": 0, "scene": "opening", "beat": 0 },
+    { "at": 3.6, "scene": "opening", "beat": 1 },
+    { "at": 7.0, "scene": "world", "beat": 0 },
+    { "at": 12.0, "scene": "world", "beat": 1 },
+    { "at": 16.6, "scene": "world", "beat": 2 },
+    { "at": 21.0, "scene": "world", "beat": 3 }
+  ],
+  "speed": [[0, 1], [28, 1]],
+  "narration": [
+    { "id": "open0", "at": 0.2 },
+    { "id": "open1", "at": 3.8 },
+    { "id": "world0", "at": 8.0 },
+    { "id": "world1", "at": 12.4 },
+    { "id": "world2", "at": 17.0 },
+    { "id": "outro0", "at": 21.6, "subs": false }
+  ]
+}

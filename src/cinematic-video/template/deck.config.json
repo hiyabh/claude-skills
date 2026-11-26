@@ -1,0 +1,10 @@
+{
+  "title": "שם הסרטון",
+  "lang": "he",
+  "dir": "rtl",
+  "engine": "0.1.0",
+  "fonts": [
+    { "package": "heebo", "family": "Heebo", "weights": [300, 400, 500, 800], "subsets": ["hebrew", "latin"] },
+    { "package": "jetbrains-mono", "family": "JetBrains Mono", "weights": [500], "subsets": ["latin"] }
+  ]
+}
