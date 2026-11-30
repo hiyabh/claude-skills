@@ -19,6 +19,7 @@ skill work-summary
 skill pdf-flipbook
 skill book-to-print
 skill code-snippets-library
+skill ai-character-film
 skill cinematic-video
 skill git-workflow
 skill coherent-transcript-editor

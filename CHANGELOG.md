@@ -3,6 +3,11 @@
 כל שינוי משמעותי לפרויקט מתועד כאן.
 פורמט: [Keep a Changelog](https://keepachangelog.com) · גרסאות: [SemVer](https://semver.org).
 
+## [1.15.0] - 2026-11-30
+
+### Added (תוסף)
+- "סרט AI עם דמויות": פרסומת עם דמויות שמדברות עברית בשיטה של אלחנן - נכסים, פרומפט אחד לסידנס, דיבוב ו-Sync 3 ([ai-character-film](src/ai-character-film/SKILL.md))
+
 ## [1.14.0] - 2026-11-26
 
 ### Added (תוסף)
