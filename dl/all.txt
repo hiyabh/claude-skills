@@ -15,6 +15,7 @@ skill whatsapp-personality-quiz
 skill project-architecture
 skill il-law
 skill common-mistakes-tracker
+skill claude-wrapped-he
 skill work-summary
 skill pdf-flipbook
 skill book-to-print
